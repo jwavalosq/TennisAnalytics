@@ -56,6 +56,14 @@ a { color: #3a6ea5; }
 <h2>What I take away from this</h2>
 <p>Build the serve first, but never stop there. The best servers in this data did not win Slams. The players who won Slams served well and did everything else well, on every surface. That is the lesson I would give a coach, and it is the lesson I took from building this project myself: a single skill can decide a match, but only a complete game decides an era.</p>
 
+<h2>How to run it yourself</h2>
+<p>You can rerun every number on this page from the notebooks. The full steps are in the README, under "How to run it yourself". In short:</p>
+<pre><code>python scripts/download_data.py
+python scripts/build_processed.py
+python scripts/build_notebooks.py
+python -m nbconvert --to notebook --execute --inplace notebooks/*.ipynb</code></pre>
+<p>Charts land in <code>charts/</code>, processed tables in <code>data/processed/</code>.</p>
+
 <h2>Honest cuts</h2>
 <ul>
 <li>Original data: men's Slam singles only, 2000 to 2019. No women's matches, no other tournaments, no years after 2019.</li>
@@ -69,3 +77,4 @@ a { color: #3a6ea5; }
 <p>Start with the notebooks in order, 01 to 06, to see every number worked out step by step. Full details are in README.md and BUILD_REPORT.md.</p>
 </body>
 </html>
+
